@@ -1,0 +1,6 @@
+@OddsParser_HostAddress = http://localhost:5238
+
+GET {{OddsParser_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
